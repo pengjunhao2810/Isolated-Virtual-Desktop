@@ -1,0 +1,12 @@
+# 参考截图（含真实桌面内容，隐私不入库；用 capture_desktop_ref.py 自采）
+ref/full_ChromeWidg_807x614.png
+ref/*.png
+!ref/.gitkeep
+
+# 本地素材（宿主前端原图，不随包分发）
+img/
+credential.txt
+__pycache__/
+*.pyc
+*.png
+!pip_replica*.png
